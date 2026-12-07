@@ -7,9 +7,6 @@
 Building web applications with clean, maintainable code. Backend-focused, with a strong eye for the full product: APIs, databases, real-time features and the interfaces on top.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/derekserpa/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deerekst@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dereksxtt)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dereksxt/)
 
 </div>
 
@@ -24,18 +21,6 @@ I'm a developer based in **Barcelona**, currently completing a Higher Technician
 - 🌱 **Currently learning:** Advanced React with TypeScript, backend architecture, containerization, and Laravel with real-time WebSockets
 - 🌍 **Languages:** Spanish, English (and learning German)
 - 📫 **Reach me:** [deerekst@gmail.com](mailto:deerekst@gmail.com)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🛠️ **[NexusOps](https://github.com/dereksxt/NexusOps)** | Facility and maintenance management platform for multi-site organizations: assets, work orders with SLA and Kanban, preventive maintenance, inventory, roles and permissions, real-time updates, 2FA and passkeys. Covered by 101 automated tests. | Laravel · Vue 3 · TypeScript · Inertia · PostgreSQL · Redis · Horizon · Reverb · Docker |
-| 🛍️ **[TesloShop](https://github.com/dereksxt/TesloShop)** | Full-stack e-commerce app with JWT authentication, image uploads, server-state caching and a PostgreSQL database. | React 19 · TypeScript · NestJS · TypeORM · PostgreSQL · Tailwind · Docker |
-| 🛒 **[PyShop](https://github.com/dereksxt/PyShop)** | E-commerce platform with role-based access control, a Redis-powered shopping cart and auto-generated API docs. | FastAPI · React · PostgreSQL · Redis · Docker |
-| 🎵 **[Concurso Musical](https://github.com/dereksxt/concurso-musical)** | Music quiz game where players identify songs from audio clips and compete on a global leaderboard. | Vue 3 · TypeScript · Pinia · Supabase · Howler.js |
-| 🔀 **[Scramble Words](https://github.com/dereksxt/ScrambleWord)** | Word-unscrambling game built twice, with `useReducer` and with `useState`, to compare state management approaches. | React · TypeScript · Vite · Tailwind |
 
 ---
 
@@ -60,7 +45,6 @@ I'm a developer based in **Barcelona**, currently completing a Higher Technician
 ### Backend
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
