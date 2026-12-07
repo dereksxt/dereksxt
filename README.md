@@ -19,7 +19,7 @@ I'm a developer based in **Barcelona**, currently completing a Higher Technician
 - 🎯 **Focus:** Backend engineering and full-stack web development
 - 🏗 **What I enjoy:** REST APIs, database design, authentication, real-time features and Dockerized environments
 - 🌱 **Currently learning:** Advanced React with TypeScript, backend architecture, containerization, and Laravel with real-time WebSockets
-- 🌍 **Languages:** Spanish, English (and learning German)
+- 🌍 **Languages:** Spanish, English and Catalan
 - 📫 **Reach me:** [deerekst@gmail.com](mailto:deerekst@gmail.com)
 
 ---
